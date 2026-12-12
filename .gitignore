@@ -1,0 +1,18 @@
+# Documentos fuente y datos personales (no publicar)
+material/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editores y registros
+.vscode/
+.idea/
+*.log
+
+# Dependencias (si se agregan herramientas de build)
+node_modules/
+
+# Paquete de distribución generado
+Portafolio-Martin.zip
