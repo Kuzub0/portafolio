@@ -4,6 +4,8 @@ Portafolio personal y currículum vitae de Martín Ignacio Durán Pardo, estudia
 
 Sitio estático sin dependencias de build.
 
+**Sitio publicado:** <https://kuzub0.github.io/portafolio/>
+
 ## Vista local
 
 Desde la raíz del proyecto:
